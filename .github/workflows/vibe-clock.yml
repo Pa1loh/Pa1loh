@@ -1,0 +1,27 @@
+name: Update Vibe Clock Stats
+
+on:
+  schedule:
+    # Runs after your local `vibe-clock push` updates the Gist.
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+# Required: the action commits the generated SVGs back to this repo, and
+# GITHUB_TOKEN is read-only by default.
+permissions:
+  contents: write
+
+concurrency:
+  group: vibe-clock
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dexhunter/vibe-clock@v1.5.0
+        with:
+          gist_id: ${{ secrets.VIBE_CLOCK_GIST_ID }}
+          chart_types: card,donut

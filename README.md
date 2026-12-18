@@ -45,6 +45,13 @@ Desenvolvedor .NET com mais de 5 anos de experiência, focado em back-end com C#
   <img alt="Cobrinha comendo o gráfico de contribuições" src="./profile/snake.svg">
 </picture>
 
+### Uso de agentes de IA (últimos 7 dias)
+
+<p align="center">
+  <img src="images/vibe-clock-card.svg" alt="Card do vibe-clock: uso de agentes de IA" />
+  <img src="images/vibe-clock-donut.svg" alt="Donut do vibe-clock: modelos usados" />
+</p>
+
 ### Contato
 
 [LinkedIn](https://www.linkedin.com/in/devphoficial) · e-mail: pcarmofaria@hotmail.com
