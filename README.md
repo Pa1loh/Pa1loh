@@ -1,69 +1,24 @@
-### Olá! 👋 Seja bem-vindo ao meu perfil no GitHub!
+## Olá, eu sou o Paulo 👋
 
-Sou um profissional apaixonado por tecnologia, com mais de 3 anos de experiência em desenvolvimento de sistemas, especialmente com foco em BackEnd utilizando .NET.
+Desenvolvedor .NET com mais de 5 anos de experiência, focado em back-end com C#, ASP.NET Core, Entity Framework e SQL. Formado em Engenharia de Software. Hoje boa parte do meu tempo vai para uma pergunta: como colocar agentes de IA para desenvolver software sem abrir mão de TDD, Clean Architecture e CI sempre verde.
 
----
+### O que eu faço no dia a dia
 
-### 👨‍💻 Sobre mim:
+- APIs REST em .NET (de .NET Framework 4.6 a .NET 10), EF Core e Dapper, SQL Server, PostgreSQL, MySQL e Oracle
+- Clean Architecture, SOLID, DDD e TDD com xUnit e Moq
+- Microsserviços com mensageria (Azure Service Bus) e pipelines CI/CD no Azure DevOps e GitHub Actions
+- Docker, deploy Blue-Green e homelab próprio para rodar o que eu construo
 
-- 🎓 Cursando o último ano de **Engenharia de Software**  
-- 💡 Focado em boas práticas de desenvolvimento com **SOLID, TDD, Clean Code e Design Patterns**
-- 🧪 Experiência com **testes unitários** usando `xUnit` e `Moq`
-- 💼 Trabalho atual: **Desenvolvedor FullStack**
-- 🔄 Atuo com **.NET 8, Blazor, Angular, Microserviços e CI/CD com Azure DevOps**
-- 🗄️ Banco de dados: **Oracle, MySQL, SQL Server e PostgreSQL**
-- 🎯 Também atuo com **Swagger, DevExpress, Windows Forms e migração de bancos**
-- 🎨 Estudando e praticando **Figma, UX/UI, React Native e Angular**
+### Projetos em destaque
 
----
+| Projeto | O que é |
+|---|---|
+| [PadraoAI](https://github.com/Pa1loh/PadraoAI) | Padrão de desenvolvimento com agentes de IA (Claude, Codex, Antigravity): XP, TDD, segurança e economia de tokens, com time de papéis (analista, dev, revisor) e hooks que impõem as regras. Uso em todos os meus projetos. |
+| [efcore-n1-guard](https://github.com/Pa1loh/efcore-n1-guard) | Interceptor do EF Core que detecta N+1 em tempo de execução: falha rápido em Development e loga em Production. |
+| [dotnet-precommit-guard](https://github.com/Pa1loh/dotnet-precommit-guard) | Pre-commit em duas velocidades para .NET com IA: format e testes críticos no commit, suíte completa no CI. |
+| [performance-refactoring](https://github.com/Pa1loh/performance-refactoring) | Meu TCC: benchmarks Dapper x EF Core com BenchmarkDotNet (escrita, leitura, AsNoTracking). |
+| Hub Afiliado (privado) | Plataforma em produção que busca ofertas em marketplaces e publica nos grupos de Telegram. .NET 10, Clean Architecture, mais de 4 mil testes, CI e deploy Blue-Green automático. |
 
-### 🚀 Tecnologias e Ferramentas:
+### Contato
 
-<div style="display: inline_block">
-  <img align="center" alt="C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt=".NET" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg">
-  <img align="center" alt="SQLServer" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
-  <img align="center" alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Oracle" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg">
-  <img align="center" alt="Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Blazor" height="30" width="40" src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Figma" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg">
-  <img align="center" alt="Photoshop" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg">
-</div>
-
----
-
-### 📊 GitHub Stats:
-
-<div>
-  <a href="https://github.com/pa1loh">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pa1loh&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pa1loh&layout=compact&langs_count=7&theme=dark"/>
-  </a>
-</div>
-
----
-
-### 📫 Contato:
-
-- 📩 **E-mail:** pcarmofaria@hotmail.com  
-- 📞 **Celular/WhatsApp:** (44) 99812-2756  
-- 💼 [LinkedIn](https://www.linkedin.com/in/paulo-henrique-5623491b1/)  
-- 📸 [Instagram](https://www.instagram.com/pa1loh/)  
-- 🎮 [Steam](https://steamcommunity.com/id/xweba/)
-
----
-
-### ⚡ Curiosidades:
-
-Nas horas vagas gosto de:
-- 🎮 Jogar **Counter-Strike**
-- 🧙‍♂️ Jogar **Magic: The Gathering**
-- ⚽ Praticar **futsal**
-
----
-
-🤝 **Aberto a oportunidades de parcerias e colaborações em projetos. Vamos conectar e criar algo incrível juntos!**
+[LinkedIn](https://www.linkedin.com/in/devphoficial) · e-mail: pcarmofaria@hotmail.com
